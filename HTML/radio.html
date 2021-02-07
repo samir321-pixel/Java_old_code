@@ -1,0 +1,32 @@
+<html>
+    <title>Use of radio buttons</title>
+    <head>
+        <script type="text/javascript">
+            function fn1()
+            {
+               var rd1=document.getElementById("rd1");
+               var rd2=document.getElementById("rd2");
+               if(rd1.checked==true)
+               {
+                   alert("The channel selected is: "+rd1.value);
+               }
+               else if(rd2.checked==true)
+               {
+                   alert("the channel selecte is: "+rd2.value);
+               }
+               else
+               {
+                   alert("no channel selected");
+               }
+            }
+            </script>
+
+    </head>
+    <input> <br>
+        <input id="rd1" name="grp1" type="radio" value="take chance">take chance </input> 
+        <br>
+        <input id="rd2" name="grp1" type="radio" value="second chance">second terms </input>
+        <br> 
+        <button onclick="fn1()" id="btn1" >Click Me</button>
+    </body>
+</html>

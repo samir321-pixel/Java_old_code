@@ -1,0 +1,35 @@
+<html>
+    <title>Regular Expressions in JavaScript Part 1</title>
+    <head>
+        <script type="text/javascript">
+        function validat()
+         {
+             var username=document.getElementById("uname").value;
+             var regx= /E00/;
+             if(regx.test(username))
+             {
+                 alert("valid username");
+             }
+             else
+             {
+                 alert("invalid username")
+             }
+            
+        }
+        
+        
+        </script>
+        <body>
+            <form action="default.html">
+                <input id="uname" placeholder="Username" type="text"/> <br>
+                <label id="lbluser" style="color:red; visibility:hidden">Invalid Username</label>
+                <br>
+                <button onclick="validat()" type="button">Submit</button>
+
+
+
+            </form>
+
+        </body>
+    </head>
+</html> 

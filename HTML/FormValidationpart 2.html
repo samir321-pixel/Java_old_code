@@ -1,0 +1,46 @@
+<html>
+    <title>Form Validation</title>
+    <head>
+        <script type="text/javascript">
+        function validate()
+        {
+            var Username=document.getElementById("uname");
+            var Password=document.getElementById("pass");
+            if (Username.value.trim()==""|| Password.value=="")
+            {
+                alert("no blank please yr");
+                uname.style.border="solid 3px red";
+                document.getElementById("lbluser").style.visibility="visible";
+                return false;
+            }
+            else if(Password.value.trim()=="")
+            {
+                alert("blank password");
+                document.getElementById("lpass").style.visibility="visible";
+                return false;
+            }
+            else if(Password.value.trim().length<5)
+            {
+                alert("password is short");
+                return false;
+            }
+            else
+            {
+                true;
+            }
+        }
+        </script>
+        <body>
+            <form onsubmit="return validate()" action ="default.html">
+                <input id="uname" placeholder="Username"    
+                type="text"/> 
+                <label id="lbluser" style="color:red; visibility:hidden;">Invalid</label> <br> <br>
+                <input id="pass" placeholder="Password"
+                type="password" />
+                <label id="lpass" style="color:blue; visibility:hidden;">Passwrod is too short</label>
+                <br> <br>
+                <button type="submit"> Submit</button>
+            </form>
+        </body>
+    </head>
+</html>

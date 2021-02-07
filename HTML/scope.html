@@ -1,0 +1,20 @@
+<html>
+    <title> Scope of Variables</title>
+    <script type="text/javascript">
+    
+    var b=4; //global variable
+    function myfun()
+    {
+    var a=5; //local variable
+    document.write("<h1>" +a+ "</h1>");
+    document.write("<h1>" +b+ "</h1>");
+    }
+    myfun();
+    document.write("<h1>" +a+ "</h1>"); //this will not print as scope of local variable is not valid.
+    
+    
+    
+    
+    
+    </script>
+</html>

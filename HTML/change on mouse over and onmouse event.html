@@ -1,0 +1,22 @@
+<html>
+    <title> ChangeOn mouse event</title>
+    <head>
+        <script type="text/javascript"> 
+        function setNewImage()
+        {
+            document.getElementById("img1").src="pepsi.png";
+
+        }
+        function setOldImage()
+        {
+            document.getElementById("img1").src="sam.jpg";
+        }
+        </script>
+    </head>
+    <body> 
+        <img id="img1" onmouseover="setNewImage()" onmouseout="setOldImage()" src="sam.jpg" width="300"/>
+        
+         
+        
+    </body>  
+</html> 
